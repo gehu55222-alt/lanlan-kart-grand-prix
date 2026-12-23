@@ -1,5 +1,9 @@
 # Lanlan Kart — Snack Grand Prix
 
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/c/best-kart-racer-game-20261222-1600)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/gehu55222-alt/lanlan-kart-grand-prix/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/gehu55222-alt/lanlan-kart-grand-prix/reward.svg)
+
 A complete, original 3-lap kart racer that plays offline in a desktop
 browser from static files. Lanlan the cat starts at the back of an
 8-kart grid against NaoNao and friends, hunting the snack trophy.
